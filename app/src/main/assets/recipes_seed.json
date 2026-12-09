@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Trứng xào cà chua",
+    "description": "Món ăn nhanh, giàu đạm và dễ làm cho bữa cơm hằng ngày.",
+    "imageResName": "img_trung_xao_ca_chua",
+    "prepTimeMinutes": 15,
+    "calories": 280,
+    "protein": 16.5,
+    "carbs": 12.0,
+    "fat": 18.0,
+    "category": "Nấu nhanh",
+    "ingredients": [
+      { "name": "Trứng gà", "quantity": 3.0, "unit": "quả", "category": "Thịt cá" },
+      { "name": "Cà chua", "quantity": 2.0, "unit": "quả", "category": "Rau củ" },
+      { "name": "Hành lá", "quantity": 20.0, "unit": "g", "category": "Rau củ" },
+      { "name": "Dầu ăn", "quantity": 1.0, "unit": "muỗng", "category": "Gia vị" }
+    ],
+    "instructions": [
+      "Đánh tan trứng gà với một chút muối và tiêu.",
+      "Cắt múi cau cà chua, thái nhỏ hành lá.",
+      "Xào mềm cà chua rồi đổ trứng vào đảo đều đến khi chín tới."
+    ]
+  },
+  {
+    "name": "Ức gà áp chảo salad",
+    "description": "Món ăn ít dầu mỡ, giàu protein phù hợp cho người theo dõi calo.",
+    "imageResName": "img_uc_ga_ap_chao",
+    "prepTimeMinutes": 20,
+    "calories": 350,
+    "protein": 42.0,
+    "carbs": 14.0,
+    "fat": 11.5,
+    "category": "Healthy",
+    "ingredients": [
+      { "name": "Thịt gà", "quantity": 200.0, "unit": "g", "category": "Thịt cá" },
+      { "name": "Xà lách", "quantity": 100.0, "unit": "g", "category": "Rau củ" },
+      { "name": "Cà chua", "quantity": 1.0, "unit": "quả", "category": "Rau củ" },
+      { "name": "Dầu ăn", "quantity": 1.0, "unit": "muỗng", "category": "Gia vị" }
+    ],
+    "instructions": [
+      "Ướp ức gà với muối, tiêu trong 10 phút.",
+      "Áp chảo ức gà mỗi mặt khoảng 4 phút đến khi vàng đều.",
+      "Rửa sạch xà lách và cà chua, xếp ra đĩa cùng thịt gà thái lát."
+    ]
+  },
+  {
+    "name": "Cơm gà xào nấm",
+    "description": "Món chính đậm đà, đủ năng lượng cho bữa trưa và tối.",
+    "imageResName": "img_com_ga_xao_nam",
+    "prepTimeMinutes": 25,
+    "calories": 520,
+    "protein": 34.0,
+    "carbs": 58.0,
+    "fat": 15.0,
+    "category": "Món chính",
+    "ingredients": [
+      { "name": "Thịt gà", "quantity": 150.0, "unit": "g", "category": "Thịt cá" },
+      { "name": "Nấm hương", "quantity": 80.0, "unit": "g", "category": "Rau củ" },
+      { "name": "Tỏi", "quantity": 2.0, "unit": "nhánh", "category": "Gia vị" },
+      { "name": "Nước tương", "quantity": 2.0, "unit": "muỗng", "category": "Gia vị" }
+    ],
+    "instructions": [
+      "Thái miếng vừa ăn thịt gà và nấm hương, băm nhỏ tỏi.",
+      "Phi thơm tỏi, cho thịt gà vào xào săn.",
+      "Thêm nấm hương và nước tương, đảo đều thêm 5 phút rồi tắt bếp."
+    ]
+  },
+  {
+    "name": "Bánh mì trứng ốp la",
+    "description": "Bữa sáng đơn giản, chế biến dưới 10 phút.",
+    "imageResName": "img_banh_mi_op_la",
+    "prepTimeMinutes": 10,
+    "calories": 390,
+    "protein": 18.0,
+    "carbs": 45.0,
+    "fat": 14.5,
+    "category": "Bữa sáng",
+    "ingredients": [
+      { "name": "Trứng gà", "quantity": 2.0, "unit": "quả", "category": "Thịt cá" },
+      { "name": "Bánh mì", "quantity": 100.0, "unit": "g", "category": "Khác" },
+      { "name": "Dưa leo", "quantity": 50.0, "unit": "g", "category": "Rau củ" },
+      { "name": "Dầu ăn", "quantity": 1.0, "unit": "muỗng", "category": "Gia vị" }
+    ],
+    "instructions": [
+      "Làm nóng chảo với dầu ăn, đập trứng ốp la chín tới.",
+      "Rửa sạch và thái lát dưa leo.",
+      "Kẹp trứng và dưa leo vào bánh mì, dùng nóng."
+    ]
+  }
+]
