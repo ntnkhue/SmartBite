@@ -26,6 +26,11 @@ class MainActivity : ComponentActivity() {
                     )
                 }
             }
+            val context = androidx.compose.ui.platform.LocalContext.current
+            androidx.compose.runtime.LaunchedEffect(Unit) {
+                val db = com.smartbite.app.data.local.database.SmartBiteDatabase.getInstance(context)
+                com.smartbite.app.data.local.database.DatabaseSeeder.seedIfEmpty(context, db)
+            }
         }
     }
 }
