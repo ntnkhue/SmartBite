@@ -1,27 +1,6 @@
 # SmartBite – Smart Recipe & Meal Planner
 
-![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B%20(API%2026)-3DDC84?logo=android&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)
-![Room](https://img.shields.io/badge/Room-2.8.5%20%2B%20KSP-003B57?logo=sqlite&logoColor=white)
-![Architecture](https://img.shields.io/badge/Architecture-MVVM%20%2B%20UDF-orange)
-![Offline-First](https://img.shields.io/badge/Mode-Offline--First-brightgreen)
-
 **SmartBite** là ứng dụng di động Android xây dựng theo kiến trúc **Offline-First**, hỗ trợ người dùng quản lý bữa ăn cá nhân một cách chủ động và khoa học. Ứng dụng tích hợp trọn vẹn chu trình từ gợi ý công thức theo nguyên liệu sẵn có, lưu trữ món yêu thích, lập thực đơn theo tuần, tự động tổng hợp danh sách đi chợ cho đến trực quan hóa chỉ số dinh dưỡng bằng biểu đồ.
-
----
-
-## Mục lục
-
-- [1. Tính năng chính](#1-tính-năng-chính)
-- [2. Giao diện ứng dụng](#2-giao-diện-ứng-dụng)
-- [3. Công nghệ sử dụng](#3-công-nghệ-sử-dụng)
-- [4. Kiến trúc hệ thống](#4-kiến-trúc-hệ-thống)
-- [5. Thiết kế cơ sở dữ liệu](#5-thiết-kế-cơ-sở-dữ-liệu)
-- [6. Thuật toán cốt lõi](#6-thuật-toán-cốt-lõi)
-- [7. Cài đặt và chạy dự án](#7-cài-đặt-và-chạy-dự-án)
-- [8. Kiểm thử](#8-kiểm-thử)
-- [9. Thành viên thực hiện](#9-thành-viên-thực-hiện)
 
 ---
 
