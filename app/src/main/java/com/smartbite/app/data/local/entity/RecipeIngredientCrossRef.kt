@@ -22,6 +22,7 @@ import androidx.room.Index
         )
     ],
     indices = [
+        Index(value = ["recipeId"]),
         Index(value = ["ingredientId"])
     ]
 )
@@ -29,5 +30,5 @@ data class RecipeIngredientCrossRef(
     val recipeId: Int,
     val ingredientId: Int,
     val quantity: Float,
-    val unit: String
+    val unit: String // g, ml, quả, củ, nhánh, muỗng
 )

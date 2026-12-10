@@ -14,5 +14,5 @@ data class IngredientEntity(
     @PrimaryKey(autoGenerate = true)
     val ingredientId: Int = 0,
     val name: String,
-    val category: String
+    val category: String // Rau củ, Thịt cá, Gia vị, Khác
 )
