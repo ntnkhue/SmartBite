@@ -6,6 +6,7 @@ import com.smartbite.app.data.local.entity.RecipeEntity
 import com.smartbite.app.data.local.entity.RecipeIngredientDetail
 import com.smartbite.app.data.repository.MealPlanRepository
 import com.smartbite.app.data.repository.RecipeRepository
+import com.smartbite.app.di.SelectedIngredientsStore
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
@@ -16,23 +17,29 @@ import org.json.JSONArray
 data class RecipeDetailUiState(
     val recipe: RecipeEntity? = null,
     val ingredients: List<RecipeIngredientDetail> = emptyList(),
+    val selectedIngredientIds: Set<Int> = emptySet(),
     val instructions: List<String> = emptyList(),
     val isLoading: Boolean = true
-)
+) {
+    fun isIngredientOwned(ingredientId: Int): Boolean = ingredientId in selectedIngredientIds
+}
 
 class RecipeDetailViewModel(
     private val recipeId: Int,
     private val recipeRepository: RecipeRepository,
-    private val mealPlanRepository: MealPlanRepository
+    private val mealPlanRepository: MealPlanRepository,
+    selectedIngredientsStore: SelectedIngredientsStore
 ) : ViewModel() {
 
     val uiState: StateFlow<RecipeDetailUiState> = combine(
         recipeRepository.observeRecipeById(recipeId),
-        recipeRepository.observeIngredientsForRecipe(recipeId)
-    ) { recipe, ingredients ->
+        recipeRepository.observeIngredientsForRecipe(recipeId),
+        selectedIngredientsStore.selectedIds
+    ) { recipe, ingredients, selectedIds ->
         RecipeDetailUiState(
             recipe = recipe,
             ingredients = ingredients,
+            selectedIngredientIds = selectedIds,
             instructions = parseInstructions(recipe?.instructionsJson),
             isLoading = false
         )
@@ -55,7 +62,7 @@ class RecipeDetailViewModel(
                 dayOfWeek = dayOfWeek,
                 mealType = mealType,
                 recipeId = recipeId,
-                servings = servings
+                servings = servings.coerceAtLeast(1)
             )
         }
     }

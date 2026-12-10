@@ -71,9 +71,13 @@ class PickRecipeViewModel(
         mealType: String,
         recipeId: Int,
         servings: Int = 1,
+        replacePlanId: Int? = null,
         onCompleted: () -> Unit = {}
     ) {
         viewModelScope.launch {
+            if (replacePlanId != null) {
+                mealPlanRepository.removeMealById(replacePlanId)
+            }
             mealPlanRepository.addMealToPlan(
                 dayOfWeek = dayOfWeek,
                 mealType = mealType,
