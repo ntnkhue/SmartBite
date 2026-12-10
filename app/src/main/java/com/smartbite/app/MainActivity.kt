@@ -11,11 +11,23 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.lifecycle.lifecycleScope
+import com.smartbite.app.data.local.database.SmartBiteDatabase
 import com.smartbite.app.ui.theme.SmartBiteTheme
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
+        // Kích hoạt Room tạo DB và chạy DatabaseSeeder lần đầu
+        lifecycleScope.launch(Dispatchers.IO) {
+            SmartBiteDatabase.getInstance(this@MainActivity)
+                .recipeDao()
+                .countRecipes()
+        }
+
         enableEdgeToEdge()
         setContent {
             SmartBiteTheme {
