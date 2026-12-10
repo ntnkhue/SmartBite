@@ -14,7 +14,7 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
 data class MealPlanUiState(
-    val selectedDay: Int = 1, // 1 (Thứ 2) .. 7 (Chủ Nhật)
+    val selectedDay: Int = 1,
     val allPlans: List<MealPlanWithRecipe> = emptyList(),
     val plansForSelectedDay: List<MealPlanWithRecipe> = emptyList(),
     val caloriesByDay: Map<Int, Int> = (1..7).associateWith { 0 },
@@ -58,7 +58,20 @@ class MealPlanViewModel(
 
     fun onAddMeal(dayOfWeek: Int, mealType: String, recipeId: Int, servings: Int = 1) {
         viewModelScope.launch {
-            mealPlanRepository.addMealToPlan(dayOfWeek, mealType, recipeId, servings)
+            mealPlanRepository.addMealToPlan(dayOfWeek, mealType, recipeId, servings.coerceAtLeast(1))
+        }
+    }
+
+    fun onReplaceMeal(
+        oldPlanId: Int,
+        dayOfWeek: Int,
+        mealType: String,
+        newRecipeId: Int,
+        servings: Int = 1
+    ) {
+        viewModelScope.launch {
+            mealPlanRepository.removeMealById(oldPlanId)
+            mealPlanRepository.addMealToPlan(dayOfWeek, mealType, newRecipeId, servings.coerceAtLeast(1))
         }
     }
 

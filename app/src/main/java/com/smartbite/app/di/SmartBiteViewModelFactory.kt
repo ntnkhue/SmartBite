@@ -5,9 +5,9 @@ import androidx.lifecycle.ViewModelProvider
 import com.smartbite.app.ui.discover.DiscoverViewModel
 import com.smartbite.app.ui.discover.RecipeDetailViewModel
 import com.smartbite.app.ui.mealplan.MealPlanViewModel
+import com.smartbite.app.ui.mealplan.PickRecipeViewModel
 import com.smartbite.app.ui.shopping.ShoppingViewModel
 import com.smartbite.app.ui.stats.StatsViewModel
-import com.smartbite.app.ui.mealplan.PickRecipeViewModel
 
 class SmartBiteViewModelFactory(
     private val container: AppContainer
@@ -17,7 +17,10 @@ class SmartBiteViewModelFactory(
     override fun <T : ViewModel> create(modelClass: Class<T>): T {
         return when {
             modelClass.isAssignableFrom(DiscoverViewModel::class.java) -> {
-                DiscoverViewModel(container.recipeRepository) as T
+                DiscoverViewModel(
+                    recipeRepository = container.recipeRepository,
+                    selectedIngredientsStore = container.selectedIngredientsStore
+                ) as T
             }
             modelClass.isAssignableFrom(MealPlanViewModel::class.java) -> {
                 MealPlanViewModel(
@@ -31,7 +34,8 @@ class SmartBiteViewModelFactory(
             modelClass.isAssignableFrom(StatsViewModel::class.java) -> {
                 StatsViewModel(
                     recipeRepository = container.recipeRepository,
-                    mealPlanRepository = container.mealPlanRepository
+                    mealPlanRepository = container.mealPlanRepository,
+                    userPreferences = container.userPreferences
                 ) as T
             }
             modelClass.isAssignableFrom(PickRecipeViewModel::class.java) -> {
@@ -52,7 +56,8 @@ class SmartBiteViewModelFactory(
                     return RecipeDetailViewModel(
                         recipeId = recipeId,
                         recipeRepository = container.recipeRepository,
-                        mealPlanRepository = container.mealPlanRepository
+                        mealPlanRepository = container.mealPlanRepository,
+                        selectedIngredientsStore = container.selectedIngredientsStore
                     ) as T
                 }
                 throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")

@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.smartbite.app.data.local.entity.IngredientEntity
 import com.smartbite.app.data.repository.RecipeRepository
+import com.smartbite.app.di.SelectedIngredientsStore
 import com.smartbite.app.domain.logic.IngredientMatcher
 import com.smartbite.app.domain.model.MatchedRecipe
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -26,12 +27,12 @@ data class DiscoverUiState(
 
 private data class DiscoverFilter(
     val query: String = "",
-    val category: String = "Tất cả",
-    val selectedIngredientIds: Set<Int> = emptySet()
+    val category: String = "Tất cả"
 )
 
 class DiscoverViewModel(
-    private val recipeRepository: RecipeRepository
+    private val recipeRepository: RecipeRepository,
+    private val selectedIngredientsStore: SelectedIngredientsStore
 ) : ViewModel() {
 
     private val filterState = MutableStateFlow(DiscoverFilter())
@@ -39,8 +40,9 @@ class DiscoverViewModel(
     val uiState: StateFlow<DiscoverUiState> = combine(
         recipeRepository.observeAllRecipesWithIngredients(),
         recipeRepository.observeAllIngredients(),
-        filterState
-    ) { allRecipes, allIngredients, filter ->
+        filterState,
+        selectedIngredientsStore.selectedIds
+    ) { allRecipes, allIngredients, filter, selectedIds ->
         val cleanQuery = filter.query.trim().lowercase()
         val filtered = allRecipes.filter { item ->
             val matchesQuery = cleanQuery.isEmpty() ||
@@ -49,12 +51,12 @@ class DiscoverViewModel(
                     item.recipe.category.equals(filter.category, ignoreCase = true)
             matchesQuery && matchesCategory
         }
-        val matched = IngredientMatcher.matchAndSort(filtered, filter.selectedIngredientIds)
+        val matched = IngredientMatcher.matchAndSort(filtered, selectedIds)
 
         DiscoverUiState(
             searchQuery = filter.query,
             selectedCategory = filter.category,
-            selectedIngredientIds = filter.selectedIngredientIds,
+            selectedIngredientIds = selectedIds,
             allIngredients = allIngredients,
             recipes = matched,
             isLoading = false
@@ -74,18 +76,12 @@ class DiscoverViewModel(
     }
 
     fun onToggleIngredient(ingredientId: Int) {
-        filterState.update { current ->
-            val updated = if (ingredientId in current.selectedIngredientIds) {
-                current.selectedIngredientIds - ingredientId
-            } else {
-                current.selectedIngredientIds + ingredientId
-            }
-            current.copy(selectedIngredientIds = updated)
-        }
+        selectedIngredientsStore.toggle(ingredientId)
     }
 
     fun onClearFilters() {
         filterState.value = DiscoverFilter()
+        selectedIngredientsStore.clear()
     }
 
     fun onToggleFavorite(recipeId: Int, currentFavorite: Boolean) {
