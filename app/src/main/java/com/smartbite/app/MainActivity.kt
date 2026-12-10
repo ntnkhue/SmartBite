@@ -4,49 +4,27 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.runtime.LaunchedEffect
+import com.smartbite.app.data.local.database.DatabaseSeeder
+import com.smartbite.app.di.SmartBiteViewModelFactory
+import com.smartbite.app.ui.navigation.SmartBiteNavGraph
 import com.smartbite.app.ui.theme.SmartBiteTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+
+        val appContainer = (application as SmartBiteApplication).container
+        val viewModelFactory = SmartBiteViewModelFactory(appContainer)
+
         setContent {
-            SmartBiteTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
+            LaunchedEffect(Unit) {
+                DatabaseSeeder.seedIfEmpty(applicationContext, appContainer.database)
             }
-            val context = androidx.compose.ui.platform.LocalContext.current
-            androidx.compose.runtime.LaunchedEffect(Unit) {
-                val db = com.smartbite.app.data.local.database.SmartBiteDatabase.getInstance(context)
-                com.smartbite.app.data.local.database.DatabaseSeeder.seedIfEmpty(context, db)
+            SmartBiteTheme {
+                SmartBiteNavGraph(viewModelFactory = viewModelFactory)
             }
         }
-    }
-}
-
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    SmartBiteTheme {
-        Greeting("Android")
     }
 }

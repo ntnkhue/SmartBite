@@ -7,6 +7,7 @@ import com.smartbite.app.ui.discover.RecipeDetailViewModel
 import com.smartbite.app.ui.mealplan.MealPlanViewModel
 import com.smartbite.app.ui.shopping.ShoppingViewModel
 import com.smartbite.app.ui.stats.StatsViewModel
+import com.smartbite.app.ui.mealplan.PickRecipeViewModel
 
 class SmartBiteViewModelFactory(
     private val container: AppContainer
@@ -29,6 +30,12 @@ class SmartBiteViewModelFactory(
             }
             modelClass.isAssignableFrom(StatsViewModel::class.java) -> {
                 StatsViewModel(
+                    recipeRepository = container.recipeRepository,
+                    mealPlanRepository = container.mealPlanRepository
+                ) as T
+            }
+            modelClass.isAssignableFrom(PickRecipeViewModel::class.java) -> {
+                PickRecipeViewModel(
                     recipeRepository = container.recipeRepository,
                     mealPlanRepository = container.mealPlanRepository
                 ) as T
