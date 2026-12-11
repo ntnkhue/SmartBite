@@ -8,8 +8,3 @@ data class IngredientDetail(
     val quantity: Float,
     val unit: String
 )
-
-data class RecipeWithIngredients(
-    val recipe: RecipeEntity,
-    val ingredients: List<IngredientDetail>
-)

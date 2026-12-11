@@ -3,7 +3,7 @@ package com.smartbite.app.data.local.repository
 import com.smartbite.app.data.local.dao.RecipeDao
 import com.smartbite.app.data.local.entity.IngredientEntity
 import com.smartbite.app.data.local.entity.RecipeEntity
-import com.smartbite.app.domain.model.IngredientDetail
+import com.smartbite.app.data.local.entity.RecipeIngredientDetail
 import com.smartbite.app.domain.model.RecipeWithIngredients
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
@@ -28,7 +28,14 @@ class RecipeRepository(private val recipeDao: RecipeDao) {
             recipes.map { recipe ->
                 val details = crossRefByRecipe[recipe.recipeId].orEmpty().mapNotNull { ref ->
                     ingredientMap[ref.ingredientId]?.let { ing ->
-                        IngredientDetail(ing, ref.quantity, ref.unit)
+                        RecipeIngredientDetail(
+                            recipeId = recipe.recipeId,
+                            ingredientId = ing.ingredientId,
+                            name = ing.name,
+                            category = ing.category,
+                            quantity = ref.quantity,
+                            unit = ref.unit
+                        )
                     }
                 }
                 RecipeWithIngredients(recipe = recipe, ingredients = details)

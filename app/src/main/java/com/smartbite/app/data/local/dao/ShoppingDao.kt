@@ -7,6 +7,8 @@ import androidx.room.Query
 import androidx.room.Transaction
 import com.smartbite.app.data.local.entity.ShoppingItemEntity
 import kotlinx.coroutines.flow.Flow
+import androidx.room.Delete
+import androidx.room.Update
 
 @Dao
 interface ShoppingDao {

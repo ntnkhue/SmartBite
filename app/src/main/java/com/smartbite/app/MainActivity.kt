@@ -16,13 +16,6 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        // Kích hoạt Room tạo DB và chạy DatabaseSeeder lần đầu
-        lifecycleScope.launch(Dispatchers.IO) {
-            SmartBiteDatabase.getInstance(this@MainActivity)
-                .recipeDao()
-                .countRecipes()
-        }
-
         enableEdgeToEdge()
 
         val appContainer = (application as SmartBiteApplication).container
