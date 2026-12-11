@@ -197,19 +197,30 @@ class ShoppingListAggregatorTest {
     ) : RecipeDao {
         override fun observeAllRecipes(): Flow<List<RecipeEntity>> = flowOf(emptyList())
         override fun observeFavoriteRecipes(): Flow<List<RecipeEntity>> = flowOf(emptyList())
+        override fun observeRecipeById(recipeId: Int): Flow<RecipeEntity?> = flowOf(null)
+        override fun observeAllIngredients(): Flow<List<IngredientEntity>> = flowOf(emptyList())
+        override fun observeRecipeIngredients(recipeId: Int): Flow<List<RecipeIngredientCrossRef>> = flowOf(emptyList())
+        override fun observeAllCrossRefs(): Flow<List<RecipeIngredientCrossRef>> = flowOf(emptyList())
         override fun searchRecipesByName(query: String): Flow<List<RecipeEntity>> = flowOf(emptyList())
         override fun observeRecipesByCategory(category: String): Flow<List<RecipeEntity>> = flowOf(emptyList())
-        override fun observeRecipeById(recipeId: Int): Flow<RecipeEntity?> = flowOf(null)
+        override fun observeQuickRecipes(maxMinutes: Int): Flow<List<RecipeEntity>> = flowOf(emptyList())
+        override fun observeFilteredRecipes(
+            query: String,
+            category: String?,
+            maxPrepTime: Int?
+        ): Flow<List<RecipeEntity>> = flowOf(emptyList())
         override suspend fun updateFavorite(id: Int, isFav: Boolean) = Unit
         override suspend fun countRecipes(): Int = 0
+        override suspend fun findIngredientIdByName(name: String): Int? = null
+        override suspend fun getIngredientByName(name: String): IngredientEntity? = null
         override suspend fun insertRecipe(recipe: RecipeEntity): Long = 1L
         override suspend fun insertIngredient(ingredient: IngredientEntity): Long = 1L
-        override suspend fun getIngredientByName(name: String): IngredientEntity? = null
-        override fun observeAllIngredients(): Flow<List<IngredientEntity>> = flowOf(emptyList())
+        override suspend fun insertCrossRef(crossRef: RecipeIngredientCrossRef) = Unit
         override suspend fun insertRecipeIngredients(crossRefs: List<RecipeIngredientCrossRef>) = Unit
-        override fun observeAllCrossRefs(): Flow<List<RecipeIngredientCrossRef>> = flowOf(emptyList())
+        override suspend fun deleteRecipeById(id: Int) = Unit
         override fun observeIngredientsForRecipe(recipeId: Int): Flow<List<RecipeIngredientDetail>> =
             flowOf(details.filter { it.recipeId == recipeId })
         override suspend fun getAllRecipeIngredientDetails(): List<RecipeIngredientDetail> = details
+        override fun observeAllRecipeIngredientDetails(): Flow<List<RecipeIngredientDetail>> = flowOf(details)
     }
 }
