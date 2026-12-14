@@ -73,7 +73,7 @@ import com.smartbite.app.ui.components.SoftPinkPillButton
 import com.smartbite.app.ui.theme.SmartBiteTheme
 import com.smartbite.app.util.SmartBiteFormatters
 
-private val BottomBarSafePadding = 112.dp
+private val BottomBarSafePadding = 28.dp
 private val IngredientCategoryOrder = listOf("Thịt cá", "Rau củ", "Gia vị", "Khác")
 
 @Composable

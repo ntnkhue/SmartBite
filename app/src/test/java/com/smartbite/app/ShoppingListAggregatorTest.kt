@@ -211,5 +211,10 @@ class ShoppingListAggregatorTest {
         override fun observeIngredientsForRecipe(recipeId: Int): Flow<List<RecipeIngredientDetail>> =
             flowOf(details.filter { it.recipeId == recipeId })
         override suspend fun getAllRecipeIngredientDetails(): List<RecipeIngredientDetail> = details
+        override fun observeRecipeIngredients(recipeId: Int): Flow<List<RecipeIngredientCrossRef>> =
+            flowOf(emptyList())
+        override suspend fun findIngredientIdByName(name: String): Int? = null
+        override suspend fun insertCrossRef(crossRef: RecipeIngredientCrossRef) = Unit
+        override suspend fun deleteRecipeById(id: Int) = Unit
     }
 }

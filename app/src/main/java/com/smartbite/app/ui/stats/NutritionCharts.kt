@@ -36,7 +36,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.patrykandpatrick.vico.compose.cartesian.CartesianChartHost
 import com.patrykandpatrick.vico.compose.cartesian.axis.rememberAxisGuidelineComponent
 import com.patrykandpatrick.vico.compose.cartesian.axis.rememberAxisLabelComponent
@@ -94,6 +93,7 @@ fun WeeklyCaloriesBarChart(
     modifier: Modifier = Modifier
 ) {
     val colorScheme = MaterialTheme.colorScheme
+    val typography = MaterialTheme.typography
     val isPreview = LocalInspectionMode.current
 
     val normalizedDays = remember(weeklyNutrition) {
@@ -162,7 +162,7 @@ fun WeeklyCaloriesBarChart(
 
     val dataLabelComponent = rememberTextComponent(
         color = colorScheme.onSurface,
-        textSize = 10.sp,
+        textSize = typography.labelSmall.fontSize,
         typeface = Typeface.DEFAULT_BOLD,
         margins = insets(bottom = 4.dp)
     )
@@ -187,7 +187,7 @@ fun WeeklyCaloriesBarChart(
 
     val goalLabelComponent = rememberTextComponent(
         color = colorScheme.onPrimary,
-        textSize = 10.sp,
+        textSize = typography.labelSmall.fontSize,
         typeface = Typeface.DEFAULT_BOLD,
         padding = insets(horizontal = 6.dp, vertical = 2.dp),
         margins = insets(bottom = 3.dp),
@@ -207,7 +207,7 @@ fun WeeklyCaloriesBarChart(
 
     val startAxisLabel = rememberAxisLabelComponent(
         color = colorScheme.onSurface.copy(alpha = 0.65f),
-        textSize = 10.sp
+        textSize = typography.labelSmall.fontSize
     )
     val startAxisGuideline = rememberAxisGuidelineComponent(
         fill = fill(colorScheme.onSurface.copy(alpha = 0.08f)),
@@ -232,7 +232,7 @@ fun WeeklyCaloriesBarChart(
     )
     val bottomAxisLabel = rememberAxisLabelComponent(
         color = colorScheme.onSurface,
-        textSize = 12.sp
+        textSize = typography.labelMedium.fontSize
     )
     val bottomAxisFormatter = remember {
         CartesianValueFormatter { _, value, _ ->
@@ -411,19 +411,19 @@ fun WeeklyMacroBreakdownChart(
 
     val slices = listOf(
         MacroSlice(
-            label = "Carbs (Tinh bột)",
+            label = "Carbs",
             grams = macroSummary.totalCarbs,
             percent = percentages.carbsPercent,
             color = colorScheme.primary
         ),
         MacroSlice(
-            label = "Protein (Chất đạm)",
+            label = "Protein",
             grams = macroSummary.totalProtein,
             percent = percentages.proteinPercent,
             color = colorScheme.onSurface
         ),
         MacroSlice(
-            label = "Fat (Chất béo)",
+            label = "Fat",
             grams = macroSummary.totalFat,
             percent = percentages.fatPercent,
             color = colorScheme.secondary
@@ -477,15 +477,15 @@ fun WeeklyMacroBreakdownChart(
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(18.dp)
+                horizontalArrangement = Arrangement.spacedBy(14.dp)
             ) {
                 // Donut chart
                 Box(
-                    modifier = Modifier.size(116.dp),
+                    modifier = Modifier.size(100.dp),
                     contentAlignment = Alignment.Center
                 ) {
-                    Canvas(modifier = Modifier.size(116.dp)) {
-                        val strokeWidth = 16.dp.toPx()
+                    Canvas(modifier = Modifier.size(100.dp)) {
+                        val strokeWidth = 14.dp.toPx()
                         val diameter = size.minDimension - strokeWidth
                         val topLeft = Offset(strokeWidth / 2f, strokeWidth / 2f)
                         val arcSize = Size(diameter, diameter)

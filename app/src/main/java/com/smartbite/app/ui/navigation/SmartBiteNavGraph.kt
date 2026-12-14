@@ -1,11 +1,10 @@
 package com.smartbite.app.ui.navigation
 
+import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Icon
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
@@ -18,6 +17,8 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.smartbite.app.di.SmartBiteViewModelFactory
+import com.smartbite.app.ui.components.SmartBiteBottomBar
+import com.smartbite.app.ui.components.SmartBiteNavTab
 import com.smartbite.app.ui.discover.DiscoverRoute
 import com.smartbite.app.ui.discover.DiscoverViewModel
 import com.smartbite.app.ui.discover.RecipeDetailRoute
@@ -38,7 +39,13 @@ fun SmartBiteNavGraph(
     val navController = rememberNavController()
     val navBackStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = navBackStackEntry?.destination?.route
-    val showBottomBar = bottomNavItems.any { it.screen.route == currentRoute }
+    val selectedTab = when (currentRoute) {
+        Screen.Discover.route -> SmartBiteNavTab.HOME
+        Screen.MealPlan.route -> SmartBiteNavTab.MEAL_PLAN
+        Screen.ShoppingList.route -> SmartBiteNavTab.SHOPPING
+        Screen.FavoritesStats.route -> SmartBiteNavTab.PROFILE
+        else -> null
+    }
 
     // Hàm chuyển giữa 4 tab chính, tránh đè màn hình lên backstack của tab cũ
     val navigateToTab: (String) -> Unit = { route ->
@@ -52,25 +59,33 @@ fun SmartBiteNavGraph(
     }
 
     Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
         bottomBar = {
-            if (showBottomBar) {
-                NavigationBar {
-                    bottomNavItems.forEach { item ->
-                        NavigationBarItem(
-                            selected = currentRoute == item.screen.route,
-                            onClick = { navigateToTab(item.screen.route) },
-                            icon = { Icon(item.icon, contentDescription = item.label) },
-                            label = { Text(item.label) }
-                        )
-                    }
-                }
+            if (selectedTab != null) {
+                SmartBiteBottomBar(
+                    selectedTab = selectedTab,
+                    onTabSelected = { tab ->
+                        val targetRoute = when (tab) {
+                            SmartBiteNavTab.HOME -> Screen.Discover.route
+                            SmartBiteNavTab.MEAL_PLAN -> Screen.MealPlan.route
+                            SmartBiteNavTab.SHOPPING -> Screen.ShoppingList.route
+                            SmartBiteNavTab.PROFILE -> Screen.FavoritesStats.route
+                        }
+                        if (targetRoute != currentRoute) {
+                            navigateToTab(targetRoute)
+                        }
+                    },
+                    modifier = Modifier.navigationBarsPadding()
+                )
             }
         }
     ) { innerPadding ->
         NavHost(
             navController = navController,
             startDestination = Screen.Discover.route,
-            modifier = Modifier.padding(innerPadding)
+            modifier = Modifier
+                .padding(innerPadding)
+                .consumeWindowInsets(innerPadding)
         ) {
             composable(Screen.Discover.route) {
                 val vm: DiscoverViewModel = viewModel(factory = viewModelFactory)

@@ -160,7 +160,8 @@ fun FeaturedRecipeCard(
                         text = caloriesText,
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.secondary,
-                        maxLines = 1
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                 }
             }
@@ -274,7 +275,8 @@ fun GridRecipeCard(
                         text = caloriesText,
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.secondary,
-                        maxLines = 1
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                     CookTimeBadge(cookTimeText = cookTimeText)
                 }
@@ -309,7 +311,7 @@ fun CompactRecipeCard(
         // Left square-ish food image
         Box(
             modifier = Modifier
-                .width(138.dp)
+                .width(116.dp)
                 .fillMaxHeight()
                 .shadow(elevation = 3.dp, shape = imageShape)
                 .clip(imageShape)
@@ -391,7 +393,8 @@ fun CompactRecipeCard(
                         text = caloriesText,
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.secondary,
-                        maxLines = 1
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                 }
             }

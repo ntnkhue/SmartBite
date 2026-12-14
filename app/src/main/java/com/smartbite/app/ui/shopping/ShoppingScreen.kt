@@ -706,10 +706,10 @@ private fun ShoppingActionRow(
         }
 
         PrimaryPillButton(
-            text = "Thêm nguyên liệu",
+            text = "Thêm mới",
             leadingIcon = Icons.Rounded.Add,
             onClick = onAddItemClick,
-            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
+            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
             modifier = Modifier
                 .weight(1.08f)
                 .height(48.dp)
@@ -881,14 +881,14 @@ private fun AddShoppingItemDialogContent(
                     text = "Hủy",
                     onClick = onDismiss,
                     useDarkText = true,
-                    contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
                     modifier = Modifier
-                        .width(96.dp)
+                        .weight(0.38f)
                         .height(48.dp)
                 )
 
                 PrimaryPillButton(
-                    text = "Thêm vào danh sách",
+                    text = "Thêm mới",
                     enabled = isValid,
                     onClick = {
                         val qty = parseDecimalInput(quantityText)
@@ -905,9 +905,9 @@ private fun AddShoppingItemDialogContent(
                             )
                         }
                     },
-                    contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
                     modifier = Modifier
-                        .weight(1f)
+                        .weight(0.62f)
                         .height(48.dp)
                 )
             }
@@ -949,6 +949,7 @@ private fun QuickEditQuantityDialogContent(
         Column(
             modifier = Modifier
                 .fillMaxWidth()
+                .verticalScroll(rememberScrollState())
                 .padding(24.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
