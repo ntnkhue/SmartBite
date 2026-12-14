@@ -23,7 +23,9 @@ import com.smartbite.app.ui.discover.DiscoverRoute
 import com.smartbite.app.ui.discover.DiscoverViewModel
 import com.smartbite.app.ui.discover.RecipeDetailRoute
 import com.smartbite.app.ui.discover.RecipeDetailViewModel
+import com.smartbite.app.ui.mealplan.MealPlanRoute
 import com.smartbite.app.ui.mealplan.MealPlanViewModel
+import com.smartbite.app.ui.mealplan.PickRecipeRoute
 import com.smartbite.app.ui.mealplan.PickRecipeViewModel
 import com.smartbite.app.ui.shopping.ShoppingViewModel
 import com.smartbite.app.ui.stats.StatsViewModel
@@ -82,15 +84,18 @@ fun SmartBiteNavGraph(
 
             composable(Screen.MealPlan.route) {
                 val vm: MealPlanViewModel = viewModel(factory = viewModelFactory)
-                val state by vm.uiState.collectAsStateWithLifecycle()
-                PlaceholderTabScreen(
-                    title = "Thực đơn tuần",
-                    subtitle = "Đã lên lịch ${state.allPlans.size} bữa • Thứ 2: ${state.caloriesByDay[1] ?: 0} kcal",
-                    actionLabel = "Tạo danh sách đi chợ từ lịch tuần",
-                    onActionClick = {
-                        vm.onGenerateShoppingList {
-                            navigateToTab(Screen.ShoppingList.route)
-                        }
+                MealPlanRoute(
+                    viewModel = vm,
+                    onAddMealClick = { day, meal ->
+                        navController.navigate(Screen.PickRecipe.createRoute(day, meal))
+                    },
+                    onReplaceMealClick = { day, meal, replacePlanId ->
+                        navController.navigate(
+                            Screen.PickRecipe.createRoute(day, meal, replacePlanId)
+                        )
+                    },
+                    onNavigateToShopping = {
+                        navigateToTab(Screen.ShoppingList.route)
                     }
                 )
             }
@@ -142,16 +147,23 @@ fun SmartBiteNavGraph(
                 route = Screen.PickRecipe.route,
                 arguments = listOf(
                     navArgument("day") { type = NavType.IntType },
-                    navArgument("meal") { type = NavType.StringType }
+                    navArgument("meal") { type = NavType.StringType },
+                    navArgument("replacePlanId") {
+                        type = NavType.IntType
+                        defaultValue = -1
+                    }
                 )
             ) { backStackEntry ->
                 val day = backStackEntry.arguments?.getInt("day") ?: 1
                 val meal = backStackEntry.arguments?.getString("meal") ?: "BREAKFAST"
+                val rawReplacePlanId = backStackEntry.arguments?.getInt("replacePlanId") ?: -1
+                val replacePlanId = rawReplacePlanId.takeIf { it > 0 }
                 val vm: PickRecipeViewModel = viewModel(factory = viewModelFactory)
-                val state by vm.uiState.collectAsStateWithLifecycle()
-                PlaceholderTabScreen(
-                    title = "Chọn món ăn",
-                    subtitle = "${SmartBiteFormatters.dayOfWeekLabel(day)} • ${SmartBiteFormatters.mealTypeLabel(meal)} (${state.recipes.size} món sẵn có)",
+                PickRecipeRoute(
+                    dayOfWeek = day,
+                    mealType = meal,
+                    replacePlanId = replacePlanId,
+                    viewModel = vm,
                     onBackClick = { navController.popBackStack() }
                 )
             }

@@ -2,6 +2,7 @@ package com.smartbite.app.ui.mealplan
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.smartbite.app.data.local.UserPreferences
 import com.smartbite.app.data.local.entity.MealPlanEntity
 import com.smartbite.app.data.local.entity.MealPlanWithRecipe
 import com.smartbite.app.data.repository.MealPlanRepository
@@ -10,6 +11,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
@@ -18,20 +20,23 @@ data class MealPlanUiState(
     val allPlans: List<MealPlanWithRecipe> = emptyList(),
     val plansForSelectedDay: List<MealPlanWithRecipe> = emptyList(),
     val caloriesByDay: Map<Int, Int> = (1..7).associateWith { 0 },
-    val selectedDayCalories: Int = 0
+    val selectedDayCalories: Int = 0,
+    val dailyCalorieGoal: Int = UserPreferences.DEFAULT_CALORIE_GOAL
 )
 
 class MealPlanViewModel(
     private val mealPlanRepository: MealPlanRepository,
-    private val shoppingRepository: ShoppingRepository
+    private val shoppingRepository: ShoppingRepository,
+    private val userPreferences: UserPreferences? = null
 ) : ViewModel() {
 
     private val selectedDay = MutableStateFlow(1)
 
     val uiState: StateFlow<MealPlanUiState> = combine(
         mealPlanRepository.observeAllMealPlans(),
-        selectedDay
-    ) { allPlans, day ->
+        selectedDay,
+        userPreferences?.dailyCalorieGoal ?: flowOf(UserPreferences.DEFAULT_CALORIE_GOAL)
+    ) { allPlans, day, calorieGoal ->
         val caloriesMap = (1..7).associateWith { d ->
             allPlans
                 .filter { it.mealPlan.dayOfWeek == d }
@@ -44,7 +49,8 @@ class MealPlanViewModel(
             allPlans = allPlans,
             plansForSelectedDay = dayPlans,
             caloriesByDay = caloriesMap,
-            selectedDayCalories = caloriesMap[day] ?: 0
+            selectedDayCalories = caloriesMap[day] ?: 0,
+            dailyCalorieGoal = calorieGoal
         )
     }.stateIn(
         scope = viewModelScope,
