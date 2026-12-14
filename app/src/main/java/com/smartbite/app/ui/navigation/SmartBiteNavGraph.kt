@@ -27,9 +27,9 @@ import com.smartbite.app.ui.mealplan.MealPlanRoute
 import com.smartbite.app.ui.mealplan.MealPlanViewModel
 import com.smartbite.app.ui.mealplan.PickRecipeRoute
 import com.smartbite.app.ui.mealplan.PickRecipeViewModel
+import com.smartbite.app.ui.shopping.ShoppingRoute
 import com.smartbite.app.ui.shopping.ShoppingViewModel
 import com.smartbite.app.ui.stats.StatsViewModel
-import com.smartbite.app.util.SmartBiteFormatters
 
 @Composable
 fun SmartBiteNavGraph(
@@ -102,19 +102,10 @@ fun SmartBiteNavGraph(
 
             composable(Screen.ShoppingList.route) {
                 val vm: ShoppingViewModel = viewModel(factory = viewModelFactory)
-                val state by vm.uiState.collectAsStateWithLifecycle()
-                val previewItems = state.uncheckedByCategory.values
-                    .flatten()
-                    .take(5)
-                    .joinToString("\n") {
-                        "• ${it.ingredientName}: ${SmartBiteFormatters.formatQuantity(it.quantity)} ${it.unit} (${it.category})"
-                    }
-                PlaceholderTabScreen(
-                    title = "Danh sách đi chợ",
-                    subtitle = if (state.totalCount == 0) {
-                        "Chưa có nguyên liệu nào. Hãy thêm món vào Thực đơn rồi bấm Tạo danh sách đi chợ."
-                    } else {
-                        "Tổng ${state.totalCount} mục (${state.checkedCount} đã mua):\n$previewItems"
+                ShoppingRoute(
+                    viewModel = vm,
+                    onNavigateToMealPlan = {
+                        navigateToTab(Screen.MealPlan.route)
                     }
                 )
             }
