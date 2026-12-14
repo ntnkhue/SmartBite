@@ -19,7 +19,9 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.smartbite.app.di.SmartBiteViewModelFactory
+import com.smartbite.app.ui.discover.DiscoverRoute
 import com.smartbite.app.ui.discover.DiscoverViewModel
+import com.smartbite.app.ui.discover.RecipeDetailRoute
 import com.smartbite.app.ui.discover.RecipeDetailViewModel
 import com.smartbite.app.ui.mealplan.MealPlanViewModel
 import com.smartbite.app.ui.mealplan.PickRecipeViewModel
@@ -70,7 +72,7 @@ fun SmartBiteNavGraph(
         ) {
             composable(Screen.Discover.route) {
                 val vm: DiscoverViewModel = viewModel(factory = viewModelFactory)
-                DiscoverSkeletonScreen(
+                DiscoverRoute(
                     viewModel = vm,
                     onRecipeClick = { recipeId ->
                         navController.navigate(Screen.RecipeDetail.createRoute(recipeId))
@@ -130,7 +132,7 @@ fun SmartBiteNavGraph(
                 val vm: RecipeDetailViewModel = viewModel(
                     factory = viewModelFactory.createRecipeDetailFactory(recipeId)
                 )
-                RecipeDetailSkeletonScreen(
+                RecipeDetailRoute(
                     viewModel = vm,
                     onBackClick = { navController.popBackStack() }
                 )
