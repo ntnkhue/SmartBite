@@ -16,47 +16,49 @@ class RecipeRepository(
     fun observeAllRecipesWithIngredients(): Flow<List<RecipeWithIngredients>> {
         return combine(
             recipeDao.observeAllRecipes(),
-            recipeDao.observeAllIngredients(),
-            recipeDao.observeAllCrossRefs()
-        ) { recipes, ingredients, crossRefs ->
-            val ingredientMap = ingredients.associateBy { it.ingredientId }
-            val crossRefsByRecipe = crossRefs.groupBy { it.recipeId }
-
+            recipeDao.observeAllRecipeIngredientDetails()
+        ) { recipes, allDetails ->
+            val detailsByRecipe = allDetails.groupBy { it.recipeId }
             recipes.map { recipe ->
-                val details = crossRefsByRecipe[recipe.recipeId].orEmpty().mapNotNull { ref ->
-                    val ing = ingredientMap[ref.ingredientId] ?: return@mapNotNull null
-                    RecipeIngredientDetail(
-                        recipeId = recipe.recipeId,
-                        ingredientId = ing.ingredientId,
-                        name = ing.name,
-                        category = ing.category,
-                        quantity = ref.quantity,
-                        unit = ref.unit
-                    )
-                }
-                RecipeWithIngredients(recipe = recipe, ingredients = details)
+                RecipeWithIngredients(
+                    recipe = recipe,
+                    ingredients = detailsByRecipe[recipe.recipeId].orEmpty()
+                )
             }
         }
     }
 
+    // FR-01.2 + FR-01.3 + FR-01.4: Lọc từ khóa + danh mục (gồm "Nấu nhanh" < 20p) ngay từ Room rồi tính Match Score
     fun observeMatchedRecipes(
         query: String,
         category: String?,
         selectedIngredientIds: Set<Int>
     ): Flow<List<MatchedRecipe>> {
+        val cleanQuery = query.trim()
+        val isQuickFilter = category.equals("Nấu nhanh", ignoreCase = true)
+        val categoryParam = if (category.isNullOrBlank() || category == "Tất cả" || isQuickFilter) {
+            null
+        } else {
+            category
+        }
+        val maxPrepTime = if (isQuickFilter) 20 else null
+
         return combine(
-            observeAllRecipesWithIngredients()
-        ) { (allRecipes) ->
-            val cleanQuery = query.trim().lowercase()
-            val filtered = allRecipes.filter { item ->
-                val matchesQuery = cleanQuery.isEmpty() ||
-                        item.recipe.name.lowercase().contains(cleanQuery)
-                val matchesCategory = category.isNullOrBlank() ||
-                        category == "Tất cả" ||
-                        item.recipe.category.equals(category, ignoreCase = true)
-                matchesQuery && matchesCategory
+            recipeDao.observeFilteredRecipes(
+                query = cleanQuery,
+                category = categoryParam,
+                maxPrepTime = maxPrepTime
+            ),
+            recipeDao.observeAllRecipeIngredientDetails()
+        ) { filteredRecipes, allDetails ->
+            val detailsByRecipe = allDetails.groupBy { it.recipeId }
+            val recipesWithIngredients = filteredRecipes.map { recipe ->
+                RecipeWithIngredients(
+                    recipe = recipe,
+                    ingredients = detailsByRecipe[recipe.recipeId].orEmpty()
+                )
             }
-            IngredientMatcher.matchAndSort(filtered, selectedIngredientIds)
+            IngredientMatcher.matchAndSort(recipesWithIngredients, selectedIngredientIds)
         }
     }
 
