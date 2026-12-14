@@ -9,7 +9,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
-import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavType
@@ -29,6 +28,7 @@ import com.smartbite.app.ui.mealplan.PickRecipeRoute
 import com.smartbite.app.ui.mealplan.PickRecipeViewModel
 import com.smartbite.app.ui.shopping.ShoppingRoute
 import com.smartbite.app.ui.shopping.ShoppingViewModel
+import com.smartbite.app.ui.stats.FavoritesAndStatsRoute
 import com.smartbite.app.ui.stats.StatsViewModel
 
 @Composable
@@ -112,11 +112,17 @@ fun SmartBiteNavGraph(
 
             composable(Screen.FavoritesStats.route) {
                 val vm: StatsViewModel = viewModel(factory = viewModelFactory)
-                val state by vm.uiState.collectAsStateWithLifecycle()
-                val favNames = state.favoriteRecipes.joinToString(", ") { it.name }.ifBlank { "Chưa có" }
-                PlaceholderTabScreen(
-                    title = "Yêu thích & Thống kê",
-                    subtitle = "Món yêu thích (${state.favoriteRecipes.size}): $favNames\nCalo TB/ngày: ${state.weeklyAverageCalories} / ${state.dailyCalorieGoal} kcal"
+                FavoritesAndStatsRoute(
+                    viewModel = vm,
+                    onRecipeClick = { recipeId ->
+                        navController.navigate(Screen.RecipeDetail.createRoute(recipeId))
+                    },
+                    onNavigateToDiscover = {
+                        navigateToTab(Screen.Discover.route)
+                    },
+                    onNavigateToMealPlan = {
+                        navigateToTab(Screen.MealPlan.route)
+                    }
                 )
             }
 
