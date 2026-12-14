@@ -17,8 +17,14 @@ sealed class Screen(val route: String) {
         fun createRoute(recipeId: Int) = "recipe_detail/$recipeId"
     }
 
-    object PickRecipe : Screen("pick_recipe/{day}/{meal}") {
-        fun createRoute(day: Int, meal: String) = "pick_recipe/$day/$meal"
+    object PickRecipe : Screen("pick_recipe/{day}/{meal}?replacePlanId={replacePlanId}") {
+        fun createRoute(day: Int, meal: String, replacePlanId: Int? = null): String {
+            return if (replacePlanId != null) {
+                "pick_recipe/$day/$meal?replacePlanId=$replacePlanId"
+            } else {
+                "pick_recipe/$day/$meal"
+            }
+        }
     }
 }
 

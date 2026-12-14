@@ -25,7 +25,8 @@ class SmartBiteViewModelFactory(
             modelClass.isAssignableFrom(MealPlanViewModel::class.java) -> {
                 MealPlanViewModel(
                     mealPlanRepository = container.mealPlanRepository,
-                    shoppingRepository = container.shoppingRepository
+                    shoppingRepository = container.shoppingRepository,
+                    userPreferences = container.userPreferences
                 ) as T
             }
             modelClass.isAssignableFrom(ShoppingViewModel::class.java) -> {

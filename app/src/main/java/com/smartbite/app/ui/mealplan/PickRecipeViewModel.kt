@@ -66,6 +66,12 @@ class PickRecipeViewModel(
         filterState.update { it.copy(showFavoritesOnly = showFavoritesOnly) }
     }
 
+    fun onToggleFavorite(recipeId: Int, currentFavorite: Boolean) {
+        viewModelScope.launch {
+            recipeRepository.toggleFavorite(recipeId, !currentFavorite)
+        }
+    }
+
     fun onConfirmPick(
         dayOfWeek: Int,
         mealType: String,
