@@ -24,7 +24,7 @@ data class MealPlanEntity(
     @PrimaryKey(autoGenerate = true)
     val planId: Int = 0,
     val dayOfWeek: Int,       // 1 (Thứ 2) .. 7 (Chủ Nhật)
-    val mealType: String,     // BREAKFAST, LUNCH, DINNER
+    val mealType: String,     // "BREAKFAST", "LUNCH", "DINNER"
     val recipeId: Int,
     val servings: Int = 1
 )

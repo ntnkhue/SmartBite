@@ -22,7 +22,7 @@ data class RecipeEntity(
     val protein: Float,
     val carbs: Float,
     val fat: Float,
-    val category: String,         // Bữa sáng, Món chính, Healthy, Nấu nhanh
-    val instructionsJson: String, // Lưu mảng JSON các bước nấu
+    val category: String,
+    val instructionsJson: String,
     val isFavorite: Boolean = false
 )

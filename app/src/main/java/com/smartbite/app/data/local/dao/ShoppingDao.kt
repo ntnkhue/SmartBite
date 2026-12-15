@@ -1,18 +1,17 @@
 package com.smartbite.app.data.local.dao
 
 import androidx.room.Dao
-import androidx.room.Delete
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import androidx.room.Transaction
-import androidx.room.Update
 import com.smartbite.app.data.local.entity.ShoppingItemEntity
 import kotlinx.coroutines.flow.Flow
+import androidx.room.Delete
+import androidx.room.Update
 
 @Dao
 interface ShoppingDao {
-
     @Query("SELECT * FROM shopping_items ORDER BY isChecked ASC, category ASC, ingredientName ASC")
     fun observeAllShoppingItems(): Flow<List<ShoppingItemEntity>>
 

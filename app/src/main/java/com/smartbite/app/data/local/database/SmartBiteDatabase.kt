@@ -21,7 +21,7 @@ import com.smartbite.app.data.local.entity.ShoppingItemEntity
         MealPlanEntity::class,
         ShoppingItemEntity::class
     ],
-    version = 1,
+    version = 2,
     exportSchema = false
 )
 abstract class SmartBiteDatabase : RoomDatabase() {

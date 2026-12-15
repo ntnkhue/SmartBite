@@ -1,0 +1,1826 @@
+[
+  {
+    "name": "Trứng xào cà chua",
+    "description": "Món ăn nhanh, giàu đạm và dễ làm cho bữa cơm sinh viên.",
+    "imageResName": "img_trung_xao_ca_chua",
+    "prepTimeMinutes": 15,
+    "calories": 280,
+    "protein": 16.5,
+    "carbs": 12.0,
+    "fat": 18.0,
+    "category": "Nấu nhanh",
+    "ingredients": [
+      {
+        "name": "Trứng gà",
+        "quantity": 3.0,
+        "unit": "quả",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Cà chua",
+        "quantity": 2.0,
+        "unit": "quả",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Hành lá",
+        "quantity": 20.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Đánh tan trứng gà với một chút muối và tiêu.",
+      "Cắt múi cau cà chua, thái nhỏ hành lá.",
+      "Xào mềm cà chua rồi đổ trứng vào đảo đều đến khi chín tới."
+    ]
+  },
+  {
+    "name": "Cơm chiên trứng",
+    "description": "Món tận dụng cơm nguội, chế biến nhanh và no bụng.",
+    "imageResName": "img_com_chien_trung",
+    "prepTimeMinutes": 15,
+    "calories": 420,
+    "protein": 13.0,
+    "carbs": 58.0,
+    "fat": 15.0,
+    "category": "Nấu nhanh",
+    "ingredients": [
+      {
+        "name": "Cơm trắng",
+        "quantity": 250.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Trứng gà",
+        "quantity": 2.0,
+        "unit": "quả",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Hành lá",
+        "quantity": 15.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Nước mắm",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Đánh tan trứng, thái nhỏ hành lá.",
+      "Làm nóng dầu, cho trứng vào đảo tơi.",
+      "Thêm cơm và nước mắm, rang đến khi hạt cơm săn và nóng đều."
+    ]
+  },
+  {
+    "name": "Ức gà áp chảo",
+    "description": "Ức gà mềm thơm, giàu protein và phù hợp bữa ăn cân bằng.",
+    "imageResName": "img_uc_ga_ap_chao",
+    "prepTimeMinutes": 20,
+    "calories": 320,
+    "protein": 42.0,
+    "carbs": 4.0,
+    "fat": 14.0,
+    "category": "Healthy",
+    "ingredients": [
+      {
+        "name": "Ức gà",
+        "quantity": 180.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Tỏi",
+        "quantity": 2.0,
+        "unit": "nhánh",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ô liu",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Tiêu",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Rửa sạch ức gà, thấm khô và ướp với tỏi băm, tiêu.",
+      "Làm nóng chảo với dầu ô liu.",
+      "Áp chảo mỗi mặt đến khi gà chín hoàn toàn rồi thái miếng."
+    ]
+  },
+  {
+    "name": "Salad ức gà",
+    "description": "Salad tươi mát kết hợp rau xanh và ức gà cung cấp protein.",
+    "imageResName": "img_salad_uc_ga",
+    "prepTimeMinutes": 20,
+    "calories": 290,
+    "protein": 32.0,
+    "carbs": 18.0,
+    "fat": 10.0,
+    "category": "Healthy",
+    "ingredients": [
+      {
+        "name": "Ức gà",
+        "quantity": 120.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Xà lách",
+        "quantity": 80.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dưa leo",
+        "quantity": 1.0,
+        "unit": "quả",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Cà chua bi",
+        "quantity": 80.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Sốt mè rang",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Luộc hoặc áp chảo ức gà đến khi chín, để nguội rồi thái lát.",
+      "Rửa sạch xà lách, dưa leo và cà chua bi.",
+      "Trộn rau với thịt gà và sốt mè rang trước khi ăn."
+    ]
+  },
+  {
+    "name": "Phở bò",
+    "description": "Món phở truyền thống với bánh phở mềm, thịt bò và nước dùng thơm.",
+    "imageResName": "img_pho_bo",
+    "prepTimeMinutes": 35,
+    "calories": 480,
+    "protein": 28.0,
+    "carbs": 62.0,
+    "fat": 12.0,
+    "category": "Bữa sáng",
+    "ingredients": [
+      {
+        "name": "Bánh phở",
+        "quantity": 200.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Thịt bò",
+        "quantity": 100.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Hành tây",
+        "quantity": 0.5,
+        "unit": "củ",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Hành lá",
+        "quantity": 15.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Gừng",
+        "quantity": 20.0,
+        "unit": "g",
+        "category": "Rau củ"
+      }
+    ],
+    "instructions": [
+      "Nấu nước dùng với gừng và hành tây nướng cho thơm.",
+      "Trụng bánh phở qua nước sôi rồi cho vào tô.",
+      "Xếp thịt bò thái mỏng, hành lá lên trên và chan nước dùng nóng."
+    ]
+  },
+  {
+    "name": "Bún thịt nướng",
+    "description": "Bún tươi ăn cùng thịt nướng, rau sống và nước mắm chua ngọt.",
+    "imageResName": "img_bun_thit_nuong",
+    "prepTimeMinutes": 30,
+    "calories": 520,
+    "protein": 27.0,
+    "carbs": 66.0,
+    "fat": 16.0,
+    "category": "Món chính",
+    "ingredients": [
+      {
+        "name": "Bún tươi",
+        "quantity": 200.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Thịt heo",
+        "quantity": 120.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Xà lách",
+        "quantity": 50.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dưa leo",
+        "quantity": 0.5,
+        "unit": "quả",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Nước mắm",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Thái thịt heo thành lát mỏng và ướp gia vị.",
+      "Nướng hoặc áp chảo thịt đến khi chín vàng.",
+      "Cho bún và rau vào tô, thêm thịt nướng và nước mắm pha."
+    ]
+  },
+  {
+    "name": "Mì xào bò",
+    "description": "Mì xào nóng hổi với thịt bò và rau củ, phù hợp những ngày bận rộn.",
+    "imageResName": "img_mi_xao_bo",
+    "prepTimeMinutes": 20,
+    "calories": 460,
+    "protein": 25.0,
+    "carbs": 55.0,
+    "fat": 15.0,
+    "category": "Nấu nhanh",
+    "ingredients": [
+      {
+        "name": "Mì trứng",
+        "quantity": 150.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Thịt bò",
+        "quantity": 100.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Cải thìa",
+        "quantity": 80.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Tỏi",
+        "quantity": 2.0,
+        "unit": "nhánh",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Trụng mì vừa mềm rồi để ráo.",
+      "Thái thịt bò, băm tỏi và rửa sạch cải thìa.",
+      "Phi tỏi, xào bò và cải thìa, sau đó cho mì vào đảo đều."
+    ]
+  },
+  {
+    "name": "Cá hồi áp chảo",
+    "description": "Cá hồi áp chảo đơn giản, cung cấp protein và chất béo tốt.",
+    "imageResName": "img_ca_hoi_ap_chao",
+    "prepTimeMinutes": 18,
+    "calories": 390,
+    "protein": 34.0,
+    "carbs": 2.0,
+    "fat": 27.0,
+    "category": "Healthy",
+    "ingredients": [
+      {
+        "name": "Cá hồi",
+        "quantity": 150.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Chanh",
+        "quantity": 0.5,
+        "unit": "quả",
+        "category": "Khác"
+      },
+      {
+        "name": "Dầu ô liu",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Tiêu",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Rửa cá hồi, thấm khô và ướp nhẹ với tiêu.",
+      "Làm nóng chảo với dầu ô liu, áp chảo cá từ mặt da trước.",
+      "Lật cá, nấu đến khi chín vừa và dùng kèm nước cốt chanh."
+    ]
+  },
+  {
+    "name": "Cháo gà",
+    "description": "Cháo gà mềm nóng, dễ ăn và thích hợp cho bữa sáng.",
+    "imageResName": "img_chao_ga",
+    "prepTimeMinutes": 35,
+    "calories": 350,
+    "protein": 24.0,
+    "carbs": 48.0,
+    "fat": 7.0,
+    "category": "Bữa sáng",
+    "ingredients": [
+      {
+        "name": "Gạo",
+        "quantity": 80.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Thịt gà",
+        "quantity": 100.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Gừng",
+        "quantity": 10.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Hành lá",
+        "quantity": 15.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Nước mắm",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Vo gạo, cho vào nồi cùng lượng nước phù hợp và nấu nhừ.",
+      "Luộc thịt gà với vài lát gừng, sau đó xé nhỏ.",
+      "Cho thịt gà vào cháo, nêm nước mắm và rắc hành lá."
+    ]
+  },
+  {
+    "name": "Bánh mì trứng",
+    "description": "Bữa sáng gọn nhẹ với bánh mì giòn và trứng ốp la.",
+    "imageResName": "img_banh_mi_trung",
+    "prepTimeMinutes": 10,
+    "calories": 360,
+    "protein": 15.0,
+    "carbs": 42.0,
+    "fat": 15.0,
+    "category": "Bữa sáng",
+    "ingredients": [
+      {
+        "name": "Bánh mì",
+        "quantity": 100.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Trứng gà",
+        "quantity": 2.0,
+        "unit": "quả",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Dưa leo",
+        "quantity": 0.5,
+        "unit": "quả",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Làm nóng chảo với một ít dầu và chiên trứng.",
+      "Rửa sạch, thái lát dưa leo.",
+      "Kẹp trứng và dưa leo vào bánh mì rồi dùng ngay."
+    ]
+  },
+  {
+    "name": "Yến mạch sữa chuối",
+    "description": "Bữa sáng tiện lợi với yến mạch, sữa và chuối.",
+    "imageResName": "img_yen_mach_sua_chuoi",
+    "prepTimeMinutes": 8,
+    "calories": 310,
+    "protein": 12.0,
+    "carbs": 52.0,
+    "fat": 7.0,
+    "category": "Healthy",
+    "ingredients": [
+      {
+        "name": "Yến mạch",
+        "quantity": 50.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Sữa tươi",
+        "quantity": 150.0,
+        "unit": "ml",
+        "category": "Khác"
+      },
+      {
+        "name": "Chuối",
+        "quantity": 1.0,
+        "unit": "quả",
+        "category": "Khác"
+      },
+      {
+        "name": "Mật ong",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Cho yến mạch và sữa vào nồi nhỏ.",
+      "Đun lửa nhỏ và khuấy đến khi yến mạch mềm.",
+      "Thái chuối lên trên, thêm mật ong và thưởng thức."
+    ]
+  },
+  {
+    "name": "Cơm gà xối mỡ",
+    "description": "Cơm nóng ăn cùng đùi gà chiên giòn và dưa leo.",
+    "imageResName": "img_com_ga_xoi_mo",
+    "prepTimeMinutes": 35,
+    "calories": 650,
+    "protein": 32.0,
+    "carbs": 70.0,
+    "fat": 27.0,
+    "category": "Món chính",
+    "ingredients": [
+      {
+        "name": "Cơm trắng",
+        "quantity": 200.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Đùi gà",
+        "quantity": 180.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Dưa leo",
+        "quantity": 0.5,
+        "unit": "quả",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Tỏi",
+        "quantity": 2.0,
+        "unit": "nhánh",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 2.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Rửa sạch đùi gà, ướp với tỏi băm và gia vị.",
+      "Chiên gà đến khi da vàng giòn và thịt chín.",
+      "Dọn gà cùng cơm nóng và dưa leo thái lát."
+    ]
+  },
+  {
+    "name": "Đậu hũ sốt cà chua",
+    "description": "Đậu hũ mềm thấm sốt cà chua, tiết kiệm và dễ nấu.",
+    "imageResName": "img_dau_hu_sot_ca_chua",
+    "prepTimeMinutes": 18,
+    "calories": 260,
+    "protein": 15.0,
+    "carbs": 16.0,
+    "fat": 14.0,
+    "category": "Món chính",
+    "ingredients": [
+      {
+        "name": "Đậu hũ",
+        "quantity": 200.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Cà chua",
+        "quantity": 2.0,
+        "unit": "quả",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Hành lá",
+        "quantity": 15.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Nước mắm",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Cắt đậu hũ thành miếng vừa ăn và chiên sơ.",
+      "Băm nhỏ cà chua, xào mềm với dầu ăn.",
+      "Cho đậu hũ vào rim cùng sốt cà chua, nêm vừa ăn và rắc hành lá."
+    ]
+  },
+  {
+    "name": "Canh bí đỏ thịt bằm",
+    "description": "Canh bí đỏ ngọt tự nhiên nấu cùng thịt bằm.",
+    "imageResName": "img_canh_bi_do_thit_bam",
+    "prepTimeMinutes": 25,
+    "calories": 190,
+    "protein": 12.0,
+    "carbs": 22.0,
+    "fat": 6.0,
+    "category": "Món chính",
+    "ingredients": [
+      {
+        "name": "Bí đỏ",
+        "quantity": 200.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Thịt heo xay",
+        "quantity": 80.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Hành tím",
+        "quantity": 1.0,
+        "unit": "củ",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Hành lá",
+        "quantity": 10.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Nước mắm",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Gọt vỏ bí đỏ, bỏ hạt và cắt miếng vừa ăn.",
+      "Phi thơm hành tím, cho thịt xay vào xào săn.",
+      "Thêm nước và bí đỏ, nấu mềm rồi nêm nước mắm."
+    ]
+  },
+  {
+    "name": "Rau muống xào tỏi",
+    "description": "Món rau quen thuộc, thơm mùi tỏi và chế biến nhanh.",
+    "imageResName": "img_rau_muong_xao_toi",
+    "prepTimeMinutes": 12,
+    "calories": 130,
+    "protein": 4.0,
+    "carbs": 9.0,
+    "fat": 9.0,
+    "category": "Nấu nhanh",
+    "ingredients": [
+      {
+        "name": "Rau muống",
+        "quantity": 250.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Tỏi",
+        "quantity": 3.0,
+        "unit": "nhánh",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Muối",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Nhặt rau muống, rửa sạch và để ráo.",
+      "Phi thơm tỏi với dầu ăn.",
+      "Cho rau vào xào nhanh trên lửa lớn, nêm muối rồi đảo đến khi vừa chín."
+    ]
+  },
+  {
+    "name": "Thịt heo rang cháy cạnh",
+    "description": "Thịt heo rang xém cạnh, đậm đà và hợp ăn cùng cơm trắng.",
+    "imageResName": "img_thit_heo_rang_chay_canh",
+    "prepTimeMinutes": 25,
+    "calories": 430,
+    "protein": 25.0,
+    "carbs": 8.0,
+    "fat": 32.0,
+    "category": "Món chính",
+    "ingredients": [
+      {
+        "name": "Thịt ba chỉ",
+        "quantity": 180.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Hành tím",
+        "quantity": 1.0,
+        "unit": "củ",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Nước mắm",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Đường",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Tiêu",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Thái thịt ba chỉ thành miếng mỏng vừa ăn.",
+      "Cho thịt vào chảo rang đến khi xém cạnh và tiết bớt mỡ.",
+      "Thêm hành tím, nước mắm, đường và tiêu, đảo đến khi gia vị áo đều."
+    ]
+  },
+  {
+    "name": "Tôm rim mặn ngọt",
+    "description": "Tôm rim có vị mặn ngọt hài hòa, ăn cùng cơm rất hợp.",
+    "imageResName": "img_tom_rim_man_ngot",
+    "prepTimeMinutes": 20,
+    "calories": 260,
+    "protein": 30.0,
+    "carbs": 12.0,
+    "fat": 9.0,
+    "category": "Món chính",
+    "ingredients": [
+      {
+        "name": "Tôm",
+        "quantity": 180.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Tỏi",
+        "quantity": 2.0,
+        "unit": "nhánh",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Nước mắm",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Đường",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Bóc vỏ tôm, bỏ chỉ lưng và rửa sạch.",
+      "Phi thơm tỏi, cho tôm vào đảo săn.",
+      "Thêm nước mắm và đường, rim đến khi nước sốt sệt lại."
+    ]
+  },
+  {
+    "name": "Bò lúc lắc",
+    "description": "Thịt bò áp chảo cùng ớt chuông và hành tây, thơm ngon dễ ăn.",
+    "imageResName": "img_bo_luc_lac",
+    "prepTimeMinutes": 25,
+    "calories": 410,
+    "protein": 31.0,
+    "carbs": 18.0,
+    "fat": 23.0,
+    "category": "Món chính",
+    "ingredients": [
+      {
+        "name": "Thịt bò",
+        "quantity": 160.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Ớt chuông",
+        "quantity": 1.0,
+        "unit": "quả",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Hành tây",
+        "quantity": 0.5,
+        "unit": "củ",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Tỏi",
+        "quantity": 2.0,
+        "unit": "nhánh",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Thái thịt bò thành khối vuông, ướp với gia vị và tỏi băm.",
+      "Cắt ớt chuông và hành tây thành miếng vuông.",
+      "Áp chảo thịt bò trên lửa lớn, thêm rau củ và đảo nhanh."
+    ]
+  },
+  {
+    "name": "Gỏi cuốn tôm thịt",
+    "description": "Gỏi cuốn thanh mát với tôm, thịt, bún và rau sống.",
+    "imageResName": "img_goi_cuon_tom_thit",
+    "prepTimeMinutes": 30,
+    "calories": 300,
+    "protein": 20.0,
+    "carbs": 38.0,
+    "fat": 7.0,
+    "category": "Healthy",
+    "ingredients": [
+      {
+        "name": "Tôm",
+        "quantity": 100.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Thịt heo",
+        "quantity": 80.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Bún tươi",
+        "quantity": 100.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Xà lách",
+        "quantity": 50.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Bánh tráng",
+        "quantity": 20,
+        "unit": "g",
+        "category": "Khác"
+      }
+    ],
+    "instructions": [
+      "Luộc tôm và thịt heo, để nguội rồi thái lát.",
+      "Rửa sạch rau, chuẩn bị bún và bánh tráng.",
+      "Làm mềm bánh tráng, xếp nguyên liệu vào rồi cuốn chặt tay."
+    ]
+  },
+  {
+    "name": "Khoai lang nướng",
+    "description": "Món ăn vặt đơn giản, có vị ngọt tự nhiên và giàu chất xơ.",
+    "imageResName": "img_khoai_lang_nuong",
+    "prepTimeMinutes": 35,
+    "calories": 180,
+    "protein": 3.0,
+    "carbs": 41.0,
+    "fat": 0.3,
+    "category": "Healthy",
+    "ingredients": [
+      {
+        "name": "Khoai lang",
+        "quantity": 250.0,
+        "unit": "g",
+        "category": "Rau củ"
+      }
+    ],
+    "instructions": [
+      "Rửa sạch khoai lang và để ráo.",
+      "Làm nóng lò nướng hoặc nồi chiên không dầu.",
+      "Nướng khoai đến khi mềm, vỏ hơi xém và ruột chín ngọt."
+    ]
+  },
+  {
+    "name": "Sữa chua trái cây",
+    "description": "Món ăn nhẹ mát lạnh kết hợp sữa chua và trái cây tươi.",
+    "imageResName": "img_sua_chua_trai_cay",
+    "prepTimeMinutes": 7,
+    "calories": 210,
+    "protein": 7.0,
+    "carbs": 35.0,
+    "fat": 5.0,
+    "category": "Healthy",
+    "ingredients": [
+      {
+        "name": "Sữa chua",
+        "quantity": 100.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Chuối",
+        "quantity": 0.5,
+        "unit": "quả",
+        "category": "Khác"
+      },
+      {
+        "name": "Táo",
+        "quantity": 0.5,
+        "unit": "quả",
+        "category": "Khác"
+      },
+      {
+        "name": "Mật ong",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Rửa sạch táo và gọt vỏ chuối.",
+      "Cắt trái cây thành miếng nhỏ vừa ăn.",
+      "Cho sữa chua vào bát, thêm trái cây và mật ong rồi trộn đều."
+    ]
+  },
+  {
+    "name": "Bún riêu cua",
+    "description": "Bún nước đậm đà với riêu cua, cà chua và rau ăn kèm.",
+    "imageResName": "img_bun_rieu_cua",
+    "prepTimeMinutes": 40,
+    "calories": 430,
+    "protein": 24.0,
+    "carbs": 58.0,
+    "fat": 11.0,
+    "category": "Bữa sáng",
+    "ingredients": [
+      {
+        "name": "Bún tươi",
+        "quantity": 200.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Riêu cua",
+        "quantity": 100.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Cà chua",
+        "quantity": 2.0,
+        "unit": "quả",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Đậu hũ",
+        "quantity": 80.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Hành lá",
+        "quantity": 10.0,
+        "unit": "g",
+        "category": "Rau củ"
+      }
+    ],
+    "instructions": [
+      "Rửa sạch cà chua, bổ múi cau và thái nhỏ hành lá.",
+      "Nấu nước dùng, cho cà chua và riêu cua vào.",
+      "Thêm đậu hũ, nêm vừa ăn rồi chan lên bún."
+    ]
+  },
+  {
+    "name": "Mì trộn trứng",
+    "description": "Mì trộn sốt đậm vị với trứng luộc, thích hợp bữa ăn nhanh.",
+    "imageResName": "img_mi_tron_trung",
+    "prepTimeMinutes": 12,
+    "calories": 390,
+    "protein": 16.0,
+    "carbs": 54.0,
+    "fat": 13.0,
+    "category": "Nấu nhanh",
+    "ingredients": [
+      {
+        "name": "Mì gói",
+        "quantity": 150,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Trứng gà",
+        "quantity": 1.0,
+        "unit": "quả",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Hành lá",
+        "quantity": 10.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Nước tương",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Luộc mì vừa chín rồi vớt ra để ráo.",
+      "Luộc trứng, bóc vỏ và cắt đôi.",
+      "Trộn mì với gói gia vị và nước tương, thêm trứng cùng hành lá."
+    ]
+  },
+  {
+    "name": "Cơm cuộn rong biển",
+    "description": "Cơm cuộn tiện lợi với trứng và rau củ nhiều màu sắc.",
+    "imageResName": "img_com_cuon_rong_bien",
+    "prepTimeMinutes": 25,
+    "calories": 380,
+    "protein": 14.0,
+    "carbs": 58.0,
+    "fat": 10.0,
+    "category": "Bữa sáng",
+    "ingredients": [
+      {
+        "name": "Cơm trắng",
+        "quantity": 180.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Rong biển",
+        "quantity": 2.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Trứng gà",
+        "quantity": 1.0,
+        "unit": "quả",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Cà rốt",
+        "quantity": 0.5,
+        "unit": "củ",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dưa leo",
+        "quantity": 0.5,
+        "unit": "quả",
+        "category": "Rau củ"
+      }
+    ],
+    "instructions": [
+      "Tráng trứng thành lớp mỏng rồi thái sợi.",
+      "Cắt cà rốt và dưa leo thành thanh dài, chuẩn bị cơm.",
+      "Trải rong biển, dàn cơm và xếp nhân rồi cuộn chặt."
+    ]
+  },
+  {
+    "name": "Cá basa kho tiêu",
+    "description": "Cá basa kho mềm với nước màu và tiêu, đậm đà đưa cơm.",
+    "imageResName": "img_ca_basa_kho_tieu",
+    "prepTimeMinutes": 30,
+    "calories": 330,
+    "protein": 28.0,
+    "carbs": 9.0,
+    "fat": 19.0,
+    "category": "Món chính",
+    "ingredients": [
+      {
+        "name": "Cá basa",
+        "quantity": 180.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Hành tím",
+        "quantity": 1.0,
+        "unit": "củ",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Tiêu",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Nước mắm",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Đường",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Rửa cá, cắt khúc và ướp với nước mắm, tiêu, đường.",
+      "Phi thơm hành tím, cho cá vào nồi.",
+      "Thêm chút nước và kho lửa nhỏ đến khi cá chín, nước kho sánh."
+    ]
+  },
+  {
+    "name": "Gà xào sả ớt",
+    "description": "Thịt gà xào sả ớt thơm nồng, thích hợp ăn cùng cơm nóng.",
+    "imageResName": "img_ga_xao_sa_ot",
+    "prepTimeMinutes": 25,
+    "calories": 370,
+    "protein": 33.0,
+    "carbs": 10.0,
+    "fat": 21.0,
+    "category": "Món chính",
+    "ingredients": [
+      {
+        "name": "Thịt gà",
+        "quantity": 180.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Sả",
+        "quantity": 2.0,
+        "unit": "nhánh",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Ớt",
+        "quantity": 1.0,
+        "unit": "quả",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Tỏi",
+        "quantity": 2.0,
+        "unit": "nhánh",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Thái thịt gà thành miếng vừa ăn, băm sả và tỏi.",
+      "Ướp gà với sả, tỏi và gia vị khoảng 10 phút.",
+      "Phi thơm nguyên liệu, cho gà vào xào chín rồi thêm ớt."
+    ]
+  },
+  {
+    "name": "Trứng luộc rau củ",
+    "description": "Bữa ăn nhẹ giàu protein, kết hợp trứng luộc và rau củ tươi.",
+    "imageResName": "img_trung_luoc_rau_cu",
+    "prepTimeMinutes": 15,
+    "calories": 240,
+    "protein": 17.0,
+    "carbs": 18.0,
+    "fat": 11.0,
+    "category": "Healthy",
+    "ingredients": [
+      {
+        "name": "Trứng gà",
+        "quantity": 2.0,
+        "unit": "quả",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Bông cải xanh",
+        "quantity": 100.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Cà rốt",
+        "quantity": 0.5,
+        "unit": "củ",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Muối",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Luộc trứng trong khoảng 8–10 phút rồi bóc vỏ.",
+      "Cắt nhỏ bông cải và cà rốt, luộc hoặc hấp đến khi vừa mềm.",
+      "Dọn trứng cùng rau củ, nêm một chút muối."
+    ]
+  },
+  {
+    "name": "Bánh pancake chuối",
+    "description": "Pancake chuối mềm ngọt tự nhiên, không cần nhiều nguyên liệu.",
+    "imageResName": "img_pancake_chuoi",
+    "prepTimeMinutes": 15,
+    "calories": 290,
+    "protein": 10.0,
+    "carbs": 44.0,
+    "fat": 8.0,
+    "category": "Bữa sáng",
+    "ingredients": [
+      {
+        "name": "Chuối",
+        "quantity": 1.0,
+        "unit": "quả",
+        "category": "Khác"
+      },
+      {
+        "name": "Trứng gà",
+        "quantity": 1.0,
+        "unit": "quả",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Yến mạch",
+        "quantity": 40.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Sữa tươi",
+        "quantity": 30.0,
+        "unit": "ml",
+        "category": "Khác"
+      }
+    ],
+    "instructions": [
+      "Nghiền nhuyễn chuối trong bát.",
+      "Thêm trứng, yến mạch và sữa, trộn thành hỗn hợp sệt.",
+      "Đổ từng phần bột lên chảo chống dính, rán hai mặt đến khi vàng."
+    ]
+  },
+  {
+    "name": "Sandwich cá ngừ",
+    "description": "Sandwich cá ngừ tiện lợi, phù hợp mang theo khi đi học.",
+    "imageResName": "img_sandwich_ca_ngu",
+    "prepTimeMinutes": 10,
+    "calories": 340,
+    "protein": 22.0,
+    "carbs": 38.0,
+    "fat": 11.0,
+    "category": "Bữa sáng",
+    "ingredients": [
+      {
+        "name": "Bánh mì sandwich",
+        "quantity": 200,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Cá ngừ hộp",
+        "quantity": 80.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Xà lách",
+        "quantity": 30.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dưa leo",
+        "quantity": 0.5,
+        "unit": "quả",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Sốt mayonnaise",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Để ráo cá ngừ, trộn với sốt mayonnaise.",
+      "Rửa sạch xà lách và thái lát dưa leo.",
+      "Phết cá ngừ lên bánh mì, thêm rau rồi kẹp lát bánh còn lại."
+    ]
+  },
+  {
+    "name": "Đậu hũ non sốt nấm",
+    "description": "Đậu hũ non mềm mịn dùng cùng sốt nấm thanh đạm.",
+    "imageResName": "img_dau_hu_non_sot_nam",
+    "prepTimeMinutes": 20,
+    "calories": 230,
+    "protein": 14.0,
+    "carbs": 14.0,
+    "fat": 13.0,
+    "category": "Healthy",
+    "ingredients": [
+      {
+        "name": "Đậu hũ non",
+        "quantity": 180.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Nấm đông cô",
+        "quantity": 80.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Hành lá",
+        "quantity": 10.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Nước tương",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Thái nấm thành lát, cắt đậu hũ thành miếng vừa ăn.",
+      "Xào nấm với dầu ăn và nước tương.",
+      "Thêm đậu hũ, đun nhỏ lửa vài phút rồi rắc hành lá."
+    ]
+  },
+  {
+    "name": "Canh chua cá",
+    "description": "Canh chua thanh nhẹ với cá và rau củ, hợp dùng trong bữa cơm gia đình.",
+    "imageResName": "img_canh_chua_ca",
+    "prepTimeMinutes": 30,
+    "calories": 220,
+    "protein": 23.0,
+    "carbs": 18.0,
+    "fat": 6.0,
+    "category": "Món chính",
+    "ingredients": [
+      {
+        "name": "Cá lóc",
+        "quantity": 150.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Cà chua",
+        "quantity": 1.0,
+        "unit": "quả",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dứa",
+        "quantity": 80.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Đậu bắp",
+        "quantity": 60.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Me",
+        "quantity": 20.0,
+        "unit": "g",
+        "category": "Khác"
+      }
+    ],
+    "instructions": [
+      "Rửa cá và cắt thành khúc vừa ăn.",
+      "Nấu nước với me, cà chua và dứa để tạo vị chua ngọt.",
+      "Cho cá và đậu bắp vào nấu chín, nêm gia vị vừa ăn."
+    ]
+  },
+  {
+    "name": "Miến gà",
+    "description": "Miến nước nóng với thịt gà xé và hành thơm, dễ ăn vào buổi sáng.",
+    "imageResName": "img_mien_ga",
+    "prepTimeMinutes": 30,
+    "calories": 370,
+    "protein": 25.0,
+    "carbs": 52.0,
+    "fat": 7.0,
+    "category": "Bữa sáng",
+    "ingredients": [
+      {
+        "name": "Miến dong",
+        "quantity": 80.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Thịt gà",
+        "quantity": 100.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Nấm hương",
+        "quantity": 30.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Hành lá",
+        "quantity": 15.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Gừng",
+        "quantity": 10.0,
+        "unit": "g",
+        "category": "Rau củ"
+      }
+    ],
+    "instructions": [
+      "Ngâm miến trong nước cho mềm.",
+      "Luộc gà với gừng, vớt ra xé nhỏ và giữ lại nước dùng.",
+      "Nấu nấm trong nước dùng, cho miến vào tô rồi chan nước và thêm thịt gà."
+    ]
+  },
+  {
+    "name": "Bánh cuốn trứng",
+    "description": "Bánh cuốn mềm ăn kèm trứng và hành phi cho bữa sáng nhẹ nhàng.",
+    "imageResName": "img_banh_cuon_trung",
+    "prepTimeMinutes": 20,
+    "calories": 330,
+    "protein": 13.0,
+    "carbs": 49.0,
+    "fat": 9.0,
+    "category": "Bữa sáng",
+    "ingredients": [
+      {
+        "name": "Bánh cuốn",
+        "quantity": 180.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Trứng gà",
+        "quantity": 1.0,
+        "unit": "quả",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Hành phi",
+        "quantity": 10.0,
+        "unit": "g",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Nước mắm",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Dưa leo",
+        "quantity": 0.5,
+        "unit": "quả",
+        "category": "Rau củ"
+      }
+    ],
+    "instructions": [
+      "Hấp nóng bánh cuốn.",
+      "Chiên trứng thành lớp mỏng rồi thái sợi.",
+      "Dọn bánh cuốn cùng trứng, hành phi, dưa leo và nước mắm pha."
+    ]
+  },
+  {
+    "name": "Thịt bò xào hành tây",
+    "description": "Thịt bò xào nhanh với hành tây, giữ được độ mềm và vị ngọt.",
+    "imageResName": "img_thit_bo_xao_hanh_tay",
+    "prepTimeMinutes": 18,
+    "calories": 350,
+    "protein": 29.0,
+    "carbs": 12.0,
+    "fat": 20.0,
+    "category": "Nấu nhanh",
+    "ingredients": [
+      {
+        "name": "Thịt bò",
+        "quantity": 150.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Hành tây",
+        "quantity": 1.0,
+        "unit": "củ",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Tỏi",
+        "quantity": 2.0,
+        "unit": "nhánh",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Nước tương",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Thái mỏng thịt bò, ướp với nước tương và tỏi băm.",
+      "Bổ múi cau hành tây.",
+      "Phi thơm tỏi, xào bò nhanh trên lửa lớn rồi cho hành tây vào đảo chín tới."
+    ]
+  },
+  {
+    "name": "Đậu que xào thịt bò",
+    "description": "Đậu que giòn ngọt kết hợp thịt bò, dễ chế biến và tiết kiệm.",
+    "imageResName": "img_dau_que_xao_thit_bo",
+    "prepTimeMinutes": 15,
+    "calories": 220,
+    "protein": 12.0,
+    "carbs": 16.0,
+    "fat": 12.0,
+    "category": "Nấu nhanh",
+    "ingredients": [
+      {
+        "name": "Đậu que",
+        "quantity": 150.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Thịt bò",
+        "quantity": 250,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Tỏi",
+        "quantity": 2.0,
+        "unit": "nhánh",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Tước xơ đậu que, rửa sạch và cắt khúc.",
+      "Phi thơm tỏi, cho đậu que vào xào đến khi gần chín.",
+      "Đổ thịt bò đã được xào qua vào đảo đều đến khi cả hai thấm gia vị."
+    ]
+  },
+  {
+    "name": "Cơm cá ngừ sốt mayonnaise",
+    "description": "Cơm cá ngừ đơn giản với sốt béo nhẹ, phù hợp bữa trưa nhanh.",
+    "imageResName": "img_com_ca_ngu_mayo",
+    "prepTimeMinutes": 10,
+    "calories": 440,
+    "protein": 24.0,
+    "carbs": 58.0,
+    "fat": 12.0,
+    "category": "Nấu nhanh",
+    "ingredients": [
+      {
+        "name": "Cơm trắng",
+        "quantity": 200.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Cá ngừ hộp",
+        "quantity": 90.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Sốt mayonnaise",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      },
+      {
+        "name": "Dưa leo",
+        "quantity": 0.5,
+        "unit": "quả",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Hành lá",
+        "quantity": 10.0,
+        "unit": "g",
+        "category": "Rau củ"
+      }
+    ],
+    "instructions": [
+      "Để ráo cá ngừ và trộn với mayonnaise.",
+      "Thái lát dưa leo, thái nhỏ hành lá.",
+      "Cho cơm ra bát, thêm cá ngừ và rau củ lên trên."
+    ]
+  },
+  {
+    "name": "Salad cá ngừ",
+    "description": "Salad rau củ và cá ngừ giàu đạm, ít thời gian chuẩn bị.",
+    "imageResName": "img_salad_ca_ngu",
+    "prepTimeMinutes": 12,
+    "calories": 250,
+    "protein": 23.0,
+    "carbs": 18.0,
+    "fat": 9.0,
+    "category": "Healthy",
+    "ingredients": [
+      {
+        "name": "Cá ngừ hộp",
+        "quantity": 100.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Xà lách",
+        "quantity": 80.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Cà chua bi",
+        "quantity": 60.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Bắp",
+        "quantity": 40.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ô liu",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Rửa sạch xà lách và cà chua bi.",
+      "Để ráo cá ngừ, chuẩn bị bắp đã luộc.",
+      "Trộn các nguyên liệu với dầu ô liu và một chút gia vị."
+    ]
+  },
+  {
+    "name": "Bún bò xào",
+    "description": "Bún trộn thịt bò xào cùng rau thơm và nước mắm chua ngọt.",
+    "imageResName": "img_bun_bo_xao",
+    "prepTimeMinutes": 20,
+    "calories": 470,
+    "protein": 26.0,
+    "carbs": 62.0,
+    "fat": 13.0,
+    "category": "Món chính",
+    "ingredients": [
+      {
+        "name": "Bún tươi",
+        "quantity": 180.0,
+        "unit": "g",
+        "category": "Khác"
+      },
+      {
+        "name": "Thịt bò",
+        "quantity": 100.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Giá đỗ",
+        "quantity": 50.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Xà lách",
+        "quantity": 40.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Tỏi",
+        "quantity": 2.0,
+        "unit": "nhánh",
+        "category": "Rau củ"
+      }
+    ],
+    "instructions": [
+      "Thái thịt bò mỏng, ướp với tỏi và gia vị.",
+      "Xào thịt bò nhanh trên lửa lớn.",
+      "Cho bún, giá và xà lách vào tô, thêm thịt bò và nước mắm pha."
+    ]
+  },
+  {
+    "name": "Cà ri gà",
+    "description": "Gà nấu cà ri thơm béo với khoai tây và cà rốt.",
+    "imageResName": "img_ca_ri_ga",
+    "prepTimeMinutes": 45,
+    "calories": 560,
+    "protein": 31.0,
+    "carbs": 35.0,
+    "fat": 31.0,
+    "category": "Món chính",
+    "ingredients": [
+      {
+        "name": "Thịt gà",
+        "quantity": 180.0,
+        "unit": "g",
+        "category": "Thịt cá"
+      },
+      {
+        "name": "Khoai tây",
+        "quantity": 1.0,
+        "unit": "củ",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Cà rốt",
+        "quantity": 1.0,
+        "unit": "củ",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Nước cốt dừa",
+        "quantity": 100.0,
+        "unit": "ml",
+        "category": "Khác"
+      },
+      {
+        "name": "Bột cà ri",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Cắt gà và rau củ thành miếng vừa ăn, ướp gà với bột cà ri.",
+      "Xào săn thịt gà rồi thêm khoai tây và cà rốt.",
+      "Đổ nước cốt dừa cùng nước vào nấu đến khi gà và rau củ mềm."
+    ]
+  },
+  {
+    "name": "Bắp cải xào cà rốt",
+    "description": "Món rau xào thanh nhẹ, nhiều chất xơ và dễ kết hợp với cơm.",
+    "imageResName": "img_bap_cai_xao_ca_rot",
+    "prepTimeMinutes": 12,
+    "calories": 120,
+    "protein": 3.0,
+    "carbs": 17.0,
+    "fat": 5.0,
+    "category": "Nấu nhanh",
+    "ingredients": [
+      {
+        "name": "Bắp cải",
+        "quantity": 180.0,
+        "unit": "g",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Cà rốt",
+        "quantity": 0.5,
+        "unit": "củ",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Tỏi",
+        "quantity": 2.0,
+        "unit": "nhánh",
+        "category": "Rau củ"
+      },
+      {
+        "name": "Dầu ăn",
+        "quantity": 1.0,
+        "unit": "muỗng",
+        "category": "Gia vị"
+      }
+    ],
+    "instructions": [
+      "Thái bắp cải thành miếng vừa ăn, cà rốt thái sợi.",
+      "Phi thơm tỏi với dầu ăn.",
+      "Cho cà rốt và bắp cải vào xào nhanh, nêm vừa ăn."
+    ]
+  }
+]
